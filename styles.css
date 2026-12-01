@@ -30,6 +30,35 @@ body {
   paint-order: stroke fill;
 }
 
+.error-mark {
+  font: italic 900 150px Arial, sans-serif;
+  text-anchor: middle;
+}
+
+.home-link {
+  position: absolute;
+  bottom: max(24px, env(safe-area-inset-bottom));
+  left: 50%;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  background: #111;
+  color: #fff;
+  font: 16px Arial, sans-serif;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+
+.home-link:hover,
+.home-link:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
 @media (min-width: 768px) {
   #dvd {
     width: min(calc(100vw / 3.8), 218.888889vh);
